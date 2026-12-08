@@ -1,0 +1,60 @@
+{
+    "name": "gemvc/response-json",
+    "description": "Default JSON HTTP response package for the GEMVC framework ecosystem implementing gemvc/response-contracts.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "gemvc",
+        "http",
+        "json",
+        "response",
+        "api",
+        "openswoole",
+        "frankenphp"
+    ],
+    "authors": [
+        {
+            "name": "Ali Khorsandfard",
+            "homepage": "https://www.gemvc.de"
+        }
+    ],
+    "homepage": "https://github.com/gemvc/response-json",
+    "support": {
+        "issues": "https://github.com/gemvc/response-json/issues",
+        "source": "https://github.com/gemvc/response-json"
+    },
+    "require": {
+        "php": ">=8.2",
+        "gemvc/response-contracts": "^1.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gemvc\\Response\\Json\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Gemvc\\Response\\Json\\Tests\\": "tests/"
+        }
+    },
+    "archive": {
+        "exclude": [
+            "/tests",
+            "/.github",
+            "/.phpunit.cache",
+            "/.phpunit.result.cache",
+            "/phpunit.xml",
+            "/phpstan.neon"
+        ]
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse --no-progress",
+        "test": "phpunit --no-coverage"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
